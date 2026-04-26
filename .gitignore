@@ -1,0 +1,121 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+!checkpoints/stego_final_20260305_082955.pth
+
+# Datasets (large files)
+dataset/
+data/
+datasets/cityscapes/
+datasets/coco/
+datasets/deepglobe/
+datasets/brats/
+*.zip
+*.tar
+*.tar.gz
+
+# Images and Videos
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Logs and Outputs
+logs/
+outputs/
+runs/
+wandb/
+*.log
+*.out
+*.err
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.cache
+
+# Model outputs
+results/
+predictions/
+visualizations/
+segmentation_results/
+
+# Documentation (generated)
+docs/_build/
+site/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Misc
+*.md~
+.env
+.env.local
+secrets.yaml
+config.local.yaml
